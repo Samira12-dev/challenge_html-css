@@ -1,0 +1,248 @@
+.c{
+    display: flex;
+    justify-content: center;
+}
+.container {
+width: 50%;
+background-color:#e4e1e1 ;
+justify-content: center;
+flex-direction: column;
+text-align: center;
+margin: auto;
+padding: 10px;
+
+}
+.container button{
+    background-color: rgb(34, 110, 223);
+    color: #f7f6f6;
+    font-size: 16px;
+    border: none;
+    width: 40%;
+    height: 30px;
+    border-radius: 15px;
+}
+/*  challenge 2*/
+ .containe{
+    margin: 0;
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+ }
+.card{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background: rgb(235, 234, 234);           /* optional: card background */
+    border-radius: 20px; 
+    
+}
+
+.photo img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+
+}
+.info h2{
+    margin: 5px 0;
+}
+.info h4{
+    margin: 0;
+    color: rgb(105, 102, 102);
+    font-weight: normal;
+}
+.info p{
+    font-size: 14px ;
+    color: #403e3e;
+  
+    max-width: 300px;
+}
+/* fin challenge 2*/
+
+/*  challenge 3*/
+.tableTarif{
+      display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+
+}
+.columns{
+    width: 250px;
+}
+.price{
+list-style-type: none;
+padding: 20px;
+ background: #f4c9c9;
+ margin: 0;
+ text-align: center;
+}
+.price .header{
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 20px;
+}
+.prix{
+    font-weight: bold;
+     font-size: 22px;
+    margin: 15px 0;
+}
+
+/*  fin challenge 3*/
+/*  challenge 4*/
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: antiquewhite;
+    color: wheat;
+    position: relative;
+    padding: 15px 20px ;
+    margin: 10px;
+
+}
+ .navbar .logo{
+    margin-left: 20px;
+
+
+}
+ .logo img{
+    width: 50px;
+    height: 50px;
+  border-radius: 50%;
+    object-fit: cover;
+} 
+.menu{
+    display: flex;
+   list-style: none;
+   gap: 20px;
+
+}
+
+.menu   a{
+    color: rgb(82, 78, 78);
+ text-decoration: none;
+ font-size: 16px;
+ padding-right: 80px;
+}
+.hamburger{
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+#menu-toggle{
+    display: none;
+
+}
+
+
+@media(max-width: 768px){
+    .hamburger{
+        display: block;
+    }
+    .menu{
+        display: none;
+        flex-direction: column;
+        background-color: #f7f6f6;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 100%;
+        text-align: center;
+        padding: 20px 0;
+    }
+    a{
+text-decoration: none;
+padding: 8px 16px;
+color: rgb(120, 119, 119);
+    }
+    #menu-toggle:checked ~ .menu{
+        display: flex;
+    }
+
+}
+
+/* fin challenge 4*/
+
+/*  challenge 5*/
+
+.gallery{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+}
+.gallery img{
+   width: 100%;
+   height: auto;
+   display: block;
+   transition: transform 0.3s , box-shadow 0.3s;
+
+}
+
+
+/* fin challenge %*/
+
+/*  challenge 6*/
+.connexion{
+     margin: 0; 
+    display: flex;                 /* use flexbox */
+    justify-content: center;       /* center horizontally */
+    align-items: center;           /* center vertically */
+ 
+    
+}
+form{
+   border-radius: 5px;
+   background-color:  #f2f2f2;
+   padding: 20px;
+   display: flex;
+   flex-direction: column;
+   width: 300px;
+   
+}
+input{
+    margin:  5px 0px;
+    height: 20px;
+    padding: 7px;
+}
+button{
+    height: 35px;
+    margin: 5px 0px;
+    background-color: skyblue;
+    border: none;
+    border-radius: 5px;
+    color: white;
+font-family: 'Times New Roman', Times, serif;    font-size: 20px;
+}
+
+/* fin challnege 6*/
+
+
+/* start challnege 7*/
+
+.loader{
+    width: 200px;
+    height:200px;
+    border-radius: 50%;
+    border-top:skyblue solid 6px;
+    border-left: transparent solid 6px;
+    border-bottom: lightblue solid 6px;
+    border-right: transparent solid 6px;
+    animation:spin 3s  linear infinite ;
+    position: absolute;
+}
+@keyframes spin{
+    from{ transform: rotate(0deg);}
+    to{transform: rotate(360deg)}
+ }
+ 
+/* fin challnege 7*/
+
